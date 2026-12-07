@@ -19,6 +19,11 @@ Platform for managing urban incidents in Málaga: citizens report them from a mo
 Mobile app for walking around Málaga with as little heat as possible: it suggests the shortest, the coolest and a balanced route, combining open map and weather data with reports from other users.
 `Java` `Spring Boot` `PostGIS` `Expo` `React` `JWT`
 
+### [Tortilla's Croquetería](https://github.com/Lewas88/tortillas-croqueteria) · [▶️ Play it](https://lewas88.github.io/tortillas-croqueteria/)
+Time-management cooking game for the browser: run every station of the kitchen, from the béchamel to the plate, to serve each customer's croquettes just right. Playable on desktop and mobile.
+**My role:** breading and frying stations, the responsive/mobile version, save game persistence and the deployment to GitHub Pages.
+`React` `React DnD` `Vite` `GitHub Actions`
+
 ### Lebes Adventure *(private)*
 2D pixel-art video game built as a team with Unity.
 `C#` `Unity`
