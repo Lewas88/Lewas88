@@ -33,7 +33,3 @@ TMDB-inspired web application for browsing movies, built for the Web Application
 **Backend:** Spring Boot · PostgreSQL · PostGIS · REST / OpenAPI
 **Frontend & mobile:** React · React Native · Expo · Vite
 **Quality & DevOps:** JUnit · Testcontainers · GitHub Actions · Docker · Git
-
-## 📊 GitHub stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Lewas88&show_icons=true&count_private=true&hide_border=true)
