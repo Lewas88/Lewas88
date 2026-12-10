@@ -19,6 +19,10 @@ Platform for managing urban incidents in Málaga: citizens report them from a mo
 Mobile app for walking around Málaga with as little heat as possible: it suggests the shortest, the coolest and a balanced route, combining open map and weather data with reports from other users.
 `Java` `Spring Boot` `PostGIS` `Expo` `React` `JWT`
 
+### [unDOOMscroll](https://github.com/Lewas88/unDOOMscroll) *(work in progress)*
+Personal project to take back your focus: block distracting apps and websites on a schedule, during focus sessions, or after a few minutes of use, at the DNS level with NextDNS.
+`Java 25` `Spring Boot` `PostgreSQL` `React` `TypeScript` `Testcontainers` `Playwright` `GitHub Actions`
+
 ### [Tortilla's Croquetería](https://github.com/Lewas88/tortillas-croqueteria) · [▶️ Play it](https://lewas88.github.io/tortillas-croqueteria/)
 Time-management cooking game for the browser: run every station of the kitchen, from the béchamel to the plate, to serve each customer's croquettes just right. Playable on desktop and mobile.
 **My role:** breading and frying stations, the responsive/mobile version, save game persistence and the deployment to GitHub Pages.
